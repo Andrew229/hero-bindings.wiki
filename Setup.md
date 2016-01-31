@@ -26,7 +26,9 @@ That's all you need!
 Your config.json file should end up looking extremely similar to this.
 
  
-> {
-> "steamid":"76561197994868115",
-> "dota2":"D:\\SteamLibrary\\steamapps\\common\\dota 2 beta"
-> }
+`{
+"steamid":"76561197994868115",
+"dota2":"D:\\SteamLibrary\\steamapps\\common\\dota 2 beta"
+}`
+
+Please note that all \'s must be \\'s like in my example configuration! Also note the " marks around the steamid and the dota2 path! Keep in mind that newline characters are fine in the configuration file, the default configuration file is formatted a little nicer than on this wiki page, so do not feel the need to modify it to be only one line!
