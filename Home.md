@@ -1,6 +1,8 @@
 # What is hero bindings? #
 Hero bindings is a Java application you run in the background while playing Dota 2 that will automatically detect what hero you're playing, and load your custom keybindings. This project is still in early development, so quite a bit of the configuration needs to be done manually, but fortunately it isn't all that complicated.
 
+I've built and tested this on **Windows only**. I have no clue if it works on OSX or Linux, and right now they aren't supported. It's written in Java though and I'm not doing anything all that platform dependent, so I wouldn't be too surprised if it does function on OSX at the very least. 
+
 # Is it VAC safe? #
 Since I'm not an official source from Valve, I can't responsibly give a definitive yes or no answer. What I will do is lay out exactly how the app works and how it interfaces with Dota 2, and you can make the determination yourself.
 
