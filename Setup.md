@@ -32,3 +32,23 @@ Your config.json file should end up looking extremely similar to this.
 }`
 
 Please note that all `\'s` must be `\\'s` like in my example configuration! Also note the " marks around the steamid and the dota2 path! Keep in mind that newline characters are fine in the configuration file, the default configuration file is formatted a little nicer than on this wiki page, so do not feel the need to modify it to be only one line!
+
+You only need to do this once, so once you get it right you'll never have to touch the configuration again.
+You'll be given somewhat friendly error messages if something isn't right. For example, if the Dota 2 directory is wrong, or if the steamid doesn't appear to be right, the app will print out some warning messages for you.
+
+# Hero specific key bindings #
+Now the real reason you're here is to setup your hero specific keybindings!
+In the release section there is a downloadable zip file called DefaultHeroBindings.zip. This is a zip file with a bunch of empty cfg files that you can fill in for each respective hero. You'll need to copy all of them into the directory `game\dota\cfg` in your Dota 2 game folder. You should already know where this is since you need it to setup the hero bindings configuration file.
+
+Note that all of the .cfg files MUST be in the root of the folder, you can't put them in a subfolder. It'll look messy, but it's currently the only way to get this to work.
+
+Now, aside from the hero config files, there's also a special file named `hb_default.cfg` this file is loaded when a hero specific keybinding file can't be found, or if the hero specific keybinding file is empty. This allows you to customize individual heroes and also setup a default profile. There's too much to go into into how to create these .cfg files, but they're just regular cfg files that people have been creating in dota for years, so there's plenty of documentation online about them, I will have a special page on the wiki with some of the configuration files I've been using.
+
+# Final step #
+In order for your `hb_default.cfg` and hero specific keybind files to work, you need to clear your keybindings in Dota 2 for the abilities/item slots that you will be customizing.
+Your Dota 2 settings should look like something like this when you're done.
+![](http://oi64.tinypic.com/de00e9.jpg)
+
+Note that you only need to clear the bindings on hero/neutral/courier/item slots that you will be customizing. So for example, if you only want to customize the hero cast abilities, then you can leave your item keybindings alone and so on and so forth. You **MUST** make sure that there are no conflicts! The keybindings you see in your Dota 2 hotkeys screen will take precedence over the keybindings you set in your .cfg files!
+
+# You're all set! #
