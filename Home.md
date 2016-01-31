@@ -15,3 +15,5 @@ The following console commands are used.
 + stop
 
 I won't go into detail on all of the commands, but basically they're regular console commands that are executable in every game, i.e. they aren't cheat protected or banned. No console enabling trickery is used to gain access to them.
+
+The important takeaway is that the record command is used to record a very short replay of your current gameplay, which is then read by hero bindings, and the relevant information is extracted. Note that this is different from the replay files you get when you finish playing a game. This replay file is from your perspective only, i.e. if you can't see it on your screen, then it more or less isn't in the replay file.
