@@ -45,7 +45,7 @@ Note that all of the .cfg files MUST be in the root of the folder, you can't put
 Now, aside from the hero config files, there's also a special file named `hb_default.cfg` this file is loaded when a hero specific keybinding file can't be found, or if the hero specific keybinding file is empty. This allows you to customize individual heroes and also setup a default profile. There's too much to go into into how to create these .cfg files, but they're just regular cfg files that people have been creating in dota for years, so there's plenty of documentation online about them, I will have a special page on the wiki with some of the configuration files I've been using.
 
 # Dota 2 Launch Options #
-You'll need to add the `-vconsole- startup flag to your Dota 2 launch options for this to work. If you don't do this step, then HeroBindings will be unable to connect to Dota 2, and basically nothing will happen.
+You'll need to add the `-vconsole` startup flag to your Dota 2 launch options for this to work. If you don't do this step, then HeroBindings will be unable to connect to Dota 2, and basically nothing will happen.
 If you don't know how to set your Dota 2 launch options, you can read about it here on the Steam website.
 https://support.steampowered.com/kb_article.php?ref=1040-JWMT-2947
 
