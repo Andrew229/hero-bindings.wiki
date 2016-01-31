@@ -56,4 +56,5 @@ Your Dota 2 settings should look like something like this when you're done.
 
 Note that you only need to clear the bindings on hero/neutral/courier/item slots that you will be customizing. So for example, if you only want to customize the hero cast abilities, then you can leave your item keybindings alone and so on and so forth. You **MUST** make sure that there are no conflicts! The keybindings you see in your Dota 2 hotkeys screen will take precedence over the keybindings you set in your .cfg files!
 
-# You're all set! #
+# Final Note #
+If you're getting a lot of file related error messages, you may need to run HeroBindings as an administrator. You can do this by right clicking HeroBindings.exe and selecting `Run as administrator`. This is NOT recommended though, only do this if you have to.
